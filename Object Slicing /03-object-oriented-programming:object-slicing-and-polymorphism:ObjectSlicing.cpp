@@ -37,7 +37,7 @@ slicedCharacter.health = 50;
 cout << "Sliced Character Health after modification: " << slicedCharacter.health << endl; // Outputs 50
 cout << "Warrior Health: " << warrior1.health << endl; // Outputs 100
 slicedCharacter.attack();
-    character& characterReference = warrior1; // No slicing occurs here
+character& characterReference = warrior1; // No slicing occurs here
 characterReference.health = 60;
 cout << "Original warrior health: " << warrior1.health << "\n";
 character* characterPointer = &warrior1;    
