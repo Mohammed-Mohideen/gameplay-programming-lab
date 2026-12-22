@@ -14,7 +14,7 @@ int main()
     }
     catch(const std::exception& e)
     {
-        cout << "Invalid Damage Value" << endl;
+        cout << "Invalid Damage Value" <<endl;
     }
 
     cout << "Game Continues..." << endl;
